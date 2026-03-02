@@ -140,3 +140,37 @@ PID: 30185 END: 1772418782346087680 :git command None ['git', 'config', '--get',
 
 PID: 30185 END: 1772418782346227712 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: sync, -c, -j4 [sid=repo-20260302T023302Z-P000075e9/repo-20260302T023302Z-P000075e9]
 
+PID: 30402 START: 1772418804980833280 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: sync, -c, -j4 [sid=repo-20260302T023324Z-P000076c2/repo-20260302T023324Z-P000076c2]
+
+PID: 30402 START: 1772418804981720320 :: parsing /home/pippi/.gitconfig
+
+PID: 30402 END: 1772418804981865984 :: parsing /home/pippi/.gitconfig
+
+PID: 30402 START: 1772418804990819840 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : cd /home/pippi/blckswan/.repo/repo
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 30402 END: 1772418804993443328 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : cd /home/pippi/blckswan/.repo/repo
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 30402 START: 1772418804993594880 :: parsing /home/pippi/blckswan/.repo/repo/.git/config
+
+PID: 30402 END: 1772418804993723136 :: parsing /home/pippi/blckswan/.repo/repo/.git/config
+
+PID: 30402 START: 1772418804993957120 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 30402 END: 1772418804996422144 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 30402 START: 1772418804996702720 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: 
+: cd /home/pippi/blckswan/.repo/manifests
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 30402 END: 1772418804997229568 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: 
+: cd /home/pippi/blckswan/.repo/manifests
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 30402 START: 1772418804999201536 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 30402 END: 1772418805001867520 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 30402 END: 1772418805002013696 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: sync, -c, -j4 [sid=repo-20260302T023324Z-P000076c2/repo-20260302T023324Z-P000076c2]
+
