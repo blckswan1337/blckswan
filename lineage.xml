@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="lineage"
+          fetch="https://github.com/LineageOS/" />
+
+  <default remote="lineage"
+           revision="lineage-21.0" />
+
+  <project name="android" path="." />
+</manifest>
