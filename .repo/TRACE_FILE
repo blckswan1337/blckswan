@@ -1,0 +1,88 @@
+PID: 26900 START: 1772417969672030208 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: init [sid=repo-20260302T021921Z-P00006914/repo-20260302T021929Z-P00006914]
+
+PID: 26900 START: 1772417969691274240 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 26900 END: 1772417969694357504 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 26900 END: 1772417969694511360 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: init [sid=repo-20260302T021921Z-P00006914/repo-20260302T021929Z-P00006914]
+
+PID: 27259 START: 1772418117549753856 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: sync, -c, --force-sync, --optimized-fetch, --no-clone-bundle, --prune, -j4 [sid=repo-20260302T022157Z-P00006a7b/repo-20260302T022157Z-P00006a7b]
+
+PID: 27259 START: 1772418117553036032 :git command None ['git', 'config', '--file', '/home/pippi/.gitconfig', '--includes', '--null', '--list'] with debug: : git config --file /home/pippi/.gitconfig --includes --null --list 1>| 2>|
+
+PID: 27259 END: 1772418117555380480 :git command None ['git', 'config', '--file', '/home/pippi/.gitconfig', '--includes', '--null', '--list'] with debug: : git config --file /home/pippi/.gitconfig --includes --null --list 1>| 2>|
+
+PID: 27259 START: 1772418117562214144 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : cd /home/pippi/blckswan/.repo/repo
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27259 END: 1772418117564701440 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : cd /home/pippi/blckswan/.repo/repo
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27259 START: 1772418117565023744 :git command None ['git', 'config', '--file', '/home/pippi/blckswan/.repo/repo/.git/config', '--includes', '--null', '--list'] with debug: : git config --file /home/pippi/blckswan/.repo/repo/.git/config --includes --null --list 1>| 2>|
+
+PID: 27259 END: 1772418117567337984 :git command None ['git', 'config', '--file', '/home/pippi/blckswan/.repo/repo/.git/config', '--includes', '--null', '--list'] with debug: : git config --file /home/pippi/blckswan/.repo/repo/.git/config --includes --null --list 1>| 2>|
+
+PID: 27259 START: 1772418117567804416 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27259 END: 1772418117570306304 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27259 START: 1772418117570630656 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: 
+: cd /home/pippi/blckswan/.repo/manifests
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27259 END: 1772418117574193920 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: 
+: cd /home/pippi/blckswan/.repo/manifests
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27259 START: 1772418117576140800 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27259 END: 1772418117578683904 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27259 END: 1772418117578826240 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: sync, -c, --force-sync, --optimized-fetch, --no-clone-bundle, --prune, -j4 [sid=repo-20260302T022157Z-P00006a7b/repo-20260302T022157Z-P00006a7b]
+
+PID: 27351 START: 1772418137896067328 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: start [sid=repo-20260302T022217Z-P00006ad7/repo-20260302T022217Z-P00006ad7]
+
+PID: 27351 START: 1772418137896467968 :: parsing /home/pippi/.gitconfig
+
+PID: 27351 END: 1772418137896594432 :: parsing /home/pippi/.gitconfig
+
+PID: 27351 START: 1772418137907259904 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27351 END: 1772418137909584384 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27351 END: 1772418137909713664 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: start [sid=repo-20260302T022217Z-P00006ad7/repo-20260302T022217Z-P00006ad7]
+
+PID: 27370 START: 1772418141092446720 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: start, --all [sid=repo-20260302T022220Z-P00006aea/repo-20260302T022221Z-P00006aea]
+
+PID: 27370 START: 1772418141092881920 :: parsing /home/pippi/.gitconfig
+
+PID: 27370 END: 1772418141093003520 :: parsing /home/pippi/.gitconfig
+
+PID: 27370 START: 1772418141103469824 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27370 END: 1772418141105760768 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27370 END: 1772418141105885184 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: start, --all [sid=repo-20260302T022220Z-P00006aea/repo-20260302T022221Z-P00006aea]
+
+PID: 27399 START: 1772418144517943040 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: start, --all, blckswan [sid=repo-20260302T022224Z-P00006b07/repo-20260302T022224Z-P00006b07]
+
+PID: 27399 START: 1772418144518319872 :: parsing /home/pippi/.gitconfig
+
+PID: 27399 END: 1772418144518443776 :: parsing /home/pippi/.gitconfig
+
+PID: 27399 START: 1772418144528544000 :git command None ['git', 'check-ref-format', 'heads/blckswan'] with debug: : git check-ref-format heads/blckswan 2>|
+
+PID: 27399 END: 1772418144530830080 :git command None ['git', 'check-ref-format', 'heads/blckswan'] with debug: : git check-ref-format heads/blckswan 2>|
+
+PID: 27399 START: 1772418144531248896 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : cd /home/pippi/blckswan/.repo/manifests
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27399 END: 1772418144531911680 :git command None ['git', 'rev-parse', '--symbolic-full-name', 'HEAD'] with debug: : cd /home/pippi/blckswan/.repo/manifests
+: git rev-parse --symbolic-full-name HEAD 1>| 2>|
+
+PID: 27399 START: 1772418144533849600 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27399 END: 1772418144536183040 :git command None ['git', 'config', '--get', 'trace2.eventtarget'] with debug: : git config --get trace2.eventtarget 1>| 2>|
+
+PID: 27399 END: 1772418144536308992 :+++++++++++++++NEW COMMAND+++++++++++++++++++ starting new command: start, --all, blckswan [sid=repo-20260302T022224Z-P00006b07/repo-20260302T022224Z-P00006b07]
+
