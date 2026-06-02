@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
-  <!-- Import full LineageOS manifest -->
-  <include name="lineage.xml" />
+  <remote name="github"
+          fetch="https://github.com/" />
 
-  <!-- Blckswan customization layer -->
-  <!-- These repos will exist later -->
-  <!-- (repo sync ignores missing ones if not added yet) -->
+  <remote name="lineage"
+          fetch="https://github.com/LineageOS/" />
+
+  <default remote="lineage"
+           revision="lineage-21.0"
+           sync-j="4" />
+
+  <!-- Pull full LineageOS source -->
+  <project name="LineageOS/android" path="." />
+
+  <!-- Blckswan identity layer -->
+  <project name="blckswan1337/android_vendor_blckswan"
+           path="vendor/blckswan"
+           remote="github"
+           revision="main" />
 
 </manifest>
